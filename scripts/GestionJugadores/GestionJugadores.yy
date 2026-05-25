@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GestionJugadores",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GestionJugadores",
+  "parent":{
+    "name":"PruebasGrafica",
+    "path":"PruebasGrafica.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
